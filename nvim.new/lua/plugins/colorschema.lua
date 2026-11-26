@@ -4,7 +4,16 @@ return {
 		name = "tokyonight",
 		priority = 1000,
 		config = function()
-			vim.cmd([[colorscheme tokyonight-night]])
+			require("tokyonight").setup({
+				style = "night",
+				on_highlights = function(hl, c)
+					hl.LineNr = { fg = c.dark5 }
+					hl.CursorLineNr = { fg = c.orange, bold = true }
+					hl.Cursor = { fg = c.bg, bg = c.orange }
+					hl.lCursor = { fg = c.bg, bg = c.orange }
+				end,
+			})
+			vim.cmd.colorscheme("tokyonight-night")
 		end,
 	},
 	{

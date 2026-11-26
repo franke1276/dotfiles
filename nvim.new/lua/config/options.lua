@@ -8,6 +8,9 @@ opt.undodir = vim.fn.stdpath("state") .. "/undo"
 
 opt.number = true
 opt.relativenumber = true
+opt.cursorline = true
+-- Use the Cursor highlight group so the colorscheme controls the terminal cursor color
+opt.guicursor = "n-v-c-sm:block-Cursor,i-ci-ve:ver25-Cursor,r-cr-o:hor20-Cursor,t:block-blinkon500-blinkoff500-TermCursor"
 
 
 opt.shada = { "'100", "<50", "s10", "h" }
